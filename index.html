@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모나미 — Make Your Mark</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Playfair+Display:ital,wght@1,500;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page" id="page">
+
+<!-- HEADER : 메뉴에 마우스를 올리면 검은 배경 + 하위 메뉴가 펼쳐짐 -->
+<header class="hd" id="hd">
+  <div class="hd-bar">
+    <a class="hd-logo" href="index.html" aria-label="모나미 홈">
+      <img class="logo-d" src="assets/logo-dark.svg" alt="monami" width="168" height="34">
+      <img class="logo-w" src="assets/logo-white.svg" alt="" width="168" height="34">
+    </a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="#" data-m="0">모나미 소개</a><a href="#" data-m="1">제품</a><a href="#" data-m="2">모나미 미술대회</a><a href="#" data-m="3">고객지원</a><a href="#" data-m="4">기업 구매 / 개발</a>
+    </nav>
+    <div class="hd-util">
+      <button type="button" class="lang">KOR<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button>
+      <button type="button" class="ic" aria-label="검색"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+    </div>
+  </div>
+  <div class="mega" id="mega">
+    <ul><li><a href="#">CEO 메시지</a></li><li><a href="#">CI</a></li><li><a href="#">회사 정보</a></li><li><a href="#">투자 정보</a></li><li><a href="#">뉴스/자료</a></li><li><a href="#">찾아오시는 길</a></li></ul>
+    <ul><li><a href="#">프리미엄 펜</a></li><li><a href="#">펜/펜슬</a></li><li><a href="#">마카/컬러링</a></li><li><a href="#">노트/사무용품</a></li><li><a href="#">잉크/리필</a></li></ul>
+    <ul><li><a href="#">대회 소개</a></li><li><a href="#">수상작 발표</a></li></ul>
+    <ul><li><a href="#">자주 묻는 질문</a></li><li><a href="#">문의하기</a></li></ul>
+    <ul><li><a href="#">대량 구매 문의</a></li><li><a href="#">기업 및 단체 구매</a></li><li><a href="#">산업용 맞춤 제품 개발</a></li></ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="cover" src="assets/hero.jpg" alt="">
+  <p class="abs hero-t1">어쩌면 삶은<br>인생이라는 종이 위에 써 내려가는<br>펜의 기록 같습니다.</p>
+  <p class="abs hero-t2">그중에서도 지우고 싶지 않은 기록이 있습니다.<br>모나미는 언제나 당신의 행복한 기록과 함께 합니다.</p>
+  <img class="abs" src="assets/logo-white.svg" alt="monami" style="left:1368px;top:468.27px;width:422px;height:85px">
+</section>
+
+<!-- BRAND : Make Your Mark -->
+<section class="brand">
+  <div class="abs brand-head">
+    <h1 class="big">Make<br><span style="letter-spacing:-6.4px">Yo</span>ur Mark</h1>
+    <p class="lead">모나미는 일상의 작은 기록부터 오래 간직하고 싶은 한 문장까지<br>저마다의 방식으로 쓰고 표현하는 순간을 함께합니다</p>
+    <a class="pill-btn" href="#">Brand Story <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M16.01 11H4v2h12.01v3L20 12l-3.99-4z"/></svg></a>
+  </div>
+  <figure class="abs card rv" style="left:970px;top:848px;width:890px;height:592.83px">
+    <img class="cover" src="assets/expertise.jpg" alt="노트에 펜으로 글을 쓰는 손">
+    <figcaption class="abs cap r" style="left:300px;top:402px"><b>Expertise</b>오랜 시간 쌓아 온 기술로<br>매일 믿고 쓸 수 있는 도구를 만듭니다</figcaption>
+  </figure>
+  <figure class="abs card rv" style="left:60px;top:1377px;width:738px;height:811px">
+    <img class="cover" src="assets/emotion.jpg" alt="조명 아래 놓인 만년필">
+    <figcaption class="abs cap" style="left:30px;top:620px"><b>Emotion</b>친구의 이야기에 귀 기울이듯<br>쓰는 사람의 작은 바람까지 살핍니다</figcaption>
+  </figure>
+  <figure class="abs card rv" style="left:970px;top:2072px;width:607px;height:607px">
+    <img class="cover" src="assets/energetic.jpg" alt="타자기 자판">
+    <figcaption class="abs cap r" style="left:17px;top:416px"><b>Energetic</b>익숙한 도구에 새로운 시도를 더해<br>쓰고 그리는 방법을 넓혀 갑니다</figcaption>
+  </figure>
+  <div class="abs quick">
+    <a href="#" class="q1"><span>MONAMI</span><i>Brand Mall</i></a>
+    <a href="#">대량 구매<br>문의</a>
+    <a href="#">고객 문의</a>
+  </div>
+</section>
+
+<!-- BP 153 -->
+<section class="bp">
+  <img class="abs" src="assets/pen-rot.webp" alt="" style="left:341px;top:0;width:1351px;height:1244px">
+  <img class="abs" src="assets/pen.webp" alt="모나미 153 볼펜" style="left:656px;top:89.27px;width:775px;height:1136px">
+  <p class="abs bp-kicker">Monami Original</p>
+  <div class="abs bp-txt">
+    <h2 class="big">BP 153</h2>
+    <p class="t">한 자루의 볼펜이<br>모나미라는 이름이 되기까지</p>
+    <p class="d">신문 한 부 값이던 15원<br>모나미는 잉크병 없이 어디서든 꺼내 쓸 수 있는<br>대한민국 최초의 유성 볼펜을 선보였습니다.</p>
+  </div>
+  <p class="abs bp-since">since 1963</p>
+  <p class="abs bp-end">1963년부터 오늘까지 사랑받아 온 153처럼<br>앞으로도 당신 곁에 한결같은 친구로 남겠습니다</p>
+</section>
+
+<!-- NEW ARRIVALS : Desk Mates -->
+<section class="new">
+  <div class="abs new-head">
+    <p class="kicker">New Arrivals</p>
+    <h2 class="big">Desk Mates</h2>
+    <div class="row">
+      <p class="lead">모나미는 일상의 작은 기록부터 오래 간직하고 싶은 한 문장까지<br>저마다의 방식으로 쓰고 표현하는 순간을 함께합니다</p>
+      <a class="pill-btn sm" href="#">VIEW MORE <svg viewBox="0 0 24 24" width="22.5" height="22.5" aria-hidden="true"><path d="M16.01 11H4v2h12.01v3L20 12l-3.99-4z"/></svg></a>
+    </div>
+  </div>
+  <div class="abs new-row">
+    <img src="assets/dm1.jpg" alt="" style="left:0;width:214px">
+    <img src="assets/dm2.webp" alt="" style="left:234px;width:380px">
+    <img src="assets/dm3.jpg" alt="" style="left:634px;width:586px">
+    <img src="assets/dm4.webp" alt="" style="left:1240px;width:369px">
+    <img src="assets/dm5.webp" alt="" style="left:1629px;width:291px">
+  </div>
+</section>
+
+<!-- BEST PRODUCT -->
+<section class="best">
+  <h2 class="abs big" style="left:60px;top:103px;line-height:1.4">Best Product</h2>
+  <div class="abs best-side">
+    <p class="lead">필기구부터 사무용품까지<br>모나미의 인기 제품을 만나보세요.</p>
+    <div class="tabs" id="tabs" role="tablist">
+      <button type="button" class="on" aria-selected="true">Premium Pen</button>
+      <button type="button" aria-selected="false">Pen / Pencil</button>
+      <button type="button" aria-selected="false">Marker / Coloring</button>
+      <button type="button" aria-selected="false">Note / Office supplies</button>
+    </div>
+  </div>
+  <div class="abs best-row">
+    <img src="assets/best1.webp" alt="프리미엄 만년필 (그린)" style="left:0;width:435px">
+    <img src="assets/best2.webp" alt="프리미엄 펜 (블랙 실버)" style="left:455px;width:435px">
+    <img src="assets/best3.webp" alt="프리미엄 볼펜 (브라운)" style="left:910px;width:251px">
+  </div>
+  <div class="abs best-bar"><i></i></div>
+</section>
+
+<!-- NEWS -->
+<section class="news">
+  <div class="abs news-head"><h2 class="big">Monami</h2><i aria-hidden="true"></i><h2 class="big">News</h2></div>
+  <div class="abs news-body">
+    <img src="assets/news.jpg" alt="모나미스토어 성수점 레이어프 협업 전시">
+    <div class="news-r">
+      <article>
+        <h3>모나미, 스킨케어 브랜드 '레이어프(LAYER.P)' 와<br>협업 전시 진행 모나미스토어 성수점에서 맞춤형 클렌징 제공한다.</h3>
+        <p class="body">문구기업 모나미는 스킨케어 브랜드 레이어프(LAYER.P)와 'Your Skin, Your Story'를 콘셉트로 내달 18일까지 모나미스토어 성수점에서 공간 협업 전시를 진행한다고 밝혔다. 레이어프(LAYER.P)는 자연 유래 성분으로 만든 큐브형 클렌저를 주력으로 하는 브랜드다. 모나미가 뷰티 브랜드와 전시를 진행하는 것은 이번이 처음이며, 다양한 산업군과의 협업을 통해 고객들에게 색다른 브랜드 경험을 제공하고자 본 전시를 기획했다. 전시 공간은 크게 클렌징 큐브 탐색 존 / 컬러 기록 토퍼 존으로 나뉜다. 클렌징 큐브 탐색 존에서는 크림큐브, 진정큐브, 베리어큐브 등 피부 컨디션별 맞춤 클렌징 제품과 레이어링 방법이 소개되어 있다.</p>
+        <div class="meta"><time>2026-12-19</time><a href="#">자세히 보기<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></a></div>
+      </article>
+      <div class="list">
+        <div class="list-h"><span>News List</span><a href="#">more</a></div>
+        <ul>
+          <li><a href="#">모나미, 지워지는 중성펜 리쥼 3·리쥼 S 신제품 출시</a><time>2026-12-15</time></li>
+          <li><a href="#">모나미, 프리미엄 ‘서명용 펜’ 1,000세트 한정 출시</a><time>2026-11-26</time></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <p class="abs ft-slogan">항상 당신 곁의<br>소중한 친구로 남겠습니다.</p>
+  <ul class="abs ft-links"><li><a href="#">회사소개</a></li><li><a href="#">개인정보 처리 방침</a></li><li><a href="#">이메일 무단 수집 거부</a></li><li><a href="#">고객 문의 접수</a></li></ul>
+  <div class="abs ft-info">
+    <address><span style="color:#e3e3e3">ADDRESS : 경기도 용인시 수지구 손곡로 17</span><span>TEL : 031-216-0153</span><span>FAX : 031-270-5154</span></address>
+    <div class="ft-r">
+      <button type="button" class="family">FAMILY SITE<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button>
+      <div class="sns">
+        <a href="#" aria-label="인스타그램"><svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="20" fill="#fff"/><path d="M15.8 11.4h8.4a4.4 4.4 0 0 1 4.4 4.4v8.4a4.4 4.4 0 0 1-4.4 4.4h-8.4a4.4 4.4 0 0 1-4.4-4.4v-8.4a4.4 4.4 0 0 1 4.4-4.4Z" fill="none" stroke="#000" stroke-width="1.85" stroke-linejoin="round"/><circle cx="20" cy="20" r="4.6" fill="none" stroke="#000" stroke-width="1.85"/><circle cx="25.52" cy="14.56" r=".85"/></svg></a>
+        <a href="#" aria-label="페이스북"><svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="20" fill="#fff"/><path d="M22.2 29.53h-4.24v-8.52h-2.77v-3.49h2.77v-2.23c0-2.99 1.55-4.76 4.67-4.76 1.01 0 1.9.09 2.16.12v3.31h-1.8c-.76 0-.79.44-.79 1.25v2.31h2.4l-.36 3.49H22.2v8.52Z"/></svg></a>
+        <a href="#" aria-label="유튜브"><svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="20" fill="#fff"/><rect x="9.39" y="12.56" width="21.23" height="14.88" rx="4.4"/><path d="M18.07 16.17c0-.35.37-.56.68-.37l5.39 3.64c.39.25.39.89 0 1.15l-5.39 3.64c-.31.19-.68-.03-.68-.37v-7.69Z" fill="#fff"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <img class="abs" src="assets/logo-footer.svg" alt="monami" style="left:70px;top:340.27px;width:1800px;height:353px">
+  <p class="abs ft-copy">COPYRIGHT(C) MONAMI.CO.,LTD. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

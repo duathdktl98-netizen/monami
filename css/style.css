@@ -1,0 +1,151 @@
+/* 모나미 리디자인 — Figma "모나미 리디" (1920px 기준)
+   화면이 1920px보다 좁으면 main.js가 페이지 전체를 비율대로 축소합니다. */
+
+/* SB 어그로 (눈누 무료 폰트) */
+@font-face{font-family:"SBAggro";font-weight:300;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroL.woff") format("woff");font-display:swap}
+@font-face{font-family:"SBAggro";font-weight:500;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroM.woff") format("woff");font-display:swap}
+@font-face{font-family:"SBAggro";font-weight:700;src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff") format("woff");font-display:swap}
+
+:root{--aggro:"SBAggro",Pretendard,sans-serif;--play:"Playfair Display",Georgia,serif;--noto:"Noto Sans KR",Pretendard,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.page{width:1920px;position:relative;font-family:Pretendard,sans-serif;color:#000;zoom:var(--z,1)}
+.abs{position:absolute}
+img{display:block}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section,footer{position:relative;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.big{font-family:var(--aggro);font-weight:700;font-size:160px;line-height:normal;letter-spacing:-3.2px;white-space:nowrap}
+.lead{font-weight:500;font-size:36px;line-height:1.4;white-space:nowrap}
+.pill-btn{display:inline-flex;align-items:center;gap:7px;border:3px solid #1c1b1f;border-radius:999px;padding:14px 30px;font-family:var(--aggro);font-weight:500;font-size:26px;line-height:normal;white-space:nowrap;transition:background .25s,color .25s}
+.pill-btn svg{fill:currentColor;transition:transform .3s}
+.pill-btn:hover{background:#000;color:#fff}
+.pill-btn:hover svg{transform:translateX(4px)}
+.pill-btn.sm{border-width:2.112px;padding:9.857px 21.122px;gap:4.93px;font-size:18.306px}
+
+/* ---------- Header + 메가 메뉴 ---------- */
+.hd{position:sticky;top:0;z-index:50;background:#fff;transition:background .3s}
+.hd-bar{display:flex;align-items:center;justify-content:space-between;height:93.72px;padding:0 60px}
+.hd-logo{position:relative;width:170px;height:34px}
+.hd-logo img{position:absolute;left:0;top:0;transition:opacity .3s}
+.hd-logo .logo-w{opacity:0}
+.gnb{display:flex;gap:77px}
+.gnb a{width:180px;text-align:center;font-family:var(--noto);font-weight:500;font-size:20px;line-height:1.4;white-space:nowrap;transition:color .3s}
+.hd-util{width:170px;display:flex;justify-content:flex-end;align-items:center;gap:10px;font-family:var(--noto);font-size:20px;line-height:1.4}
+.hd-util svg{fill:currentColor;display:block}
+.lang{display:flex;align-items:center}
+.mega{position:absolute;left:0;right:0;top:93.72px;display:flex;justify-content:center;gap:77px;height:0;overflow:hidden;background:#000;transition:height .45s cubic-bezier(.22,1,.36,1)}
+.mega ul{width:180px;display:flex;flex-direction:column;align-items:center;gap:40px;padding-top:30px}
+.mega a{font-size:20px;line-height:1.4;color:#d4d4d4;white-space:nowrap;padding-bottom:10px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.mega a:hover,.mega a:focus-visible{color:#fff;border-color:#fff;outline:none}
+.mega ul.cur a{color:#fff}
+/* 열림 상태: 헤더 전체가 검정 (Figma "메뉴" 프레임, 높이 516) */
+.hd.open{background:#000;color:#fff}
+.hd.open .hd-logo .logo-w{opacity:1}
+.hd.open .hd-logo .logo-d{opacity:0}
+.hd.open .mega{height:422.28px}
+.hd.open .gnb a{color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{height:950px;color:#fff}
+.hero-t1{left:126px;top:152.27px;font-weight:700;font-size:35.704px;line-height:1.4;white-space:nowrap}
+.hero-t2{right:130px;top:352.27px;font-size:30.176px;line-height:1.4;text-align:right;white-space:nowrap}
+
+/* ---------- Brand ---------- */
+.brand{height:2858px;background:#fff}
+.brand-head{left:67px;top:243px;display:flex;flex-direction:column;gap:48px;align-items:flex-start}
+.brand-head .big{white-space:normal;line-height:normal}
+.card{overflow:hidden;background:#d9d9d9}
+.card>img{transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.card:hover>img{transform:scale(1.04)}
+.cap{display:flex;flex-direction:column;gap:16px;width:560px;color:#fff;font-weight:500;font-size:30px;line-height:1.3;letter-spacing:-.6px}
+.cap.r{text-align:right}
+.cap b{font-family:var(--play);font-style:italic;font-weight:500;font-size:48px;line-height:1.4;letter-spacing:0}
+.quick{left:1734px;top:2276.27px;display:flex;flex-direction:column;gap:10px;width:100px}
+.quick a{position:relative;display:flex;align-items:center;justify-content:center;width:100px;height:100px;border-radius:50%;background:#000;color:#fff;font-weight:600;font-size:16px;line-height:1.4;text-align:center;transition:transform .3s}
+.quick a:hover{transform:scale(1.06)}
+.quick .q1{flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.quick .q1 span{position:absolute;left:20px;top:29px;font-size:14px}
+.quick .q1 i{position:absolute;left:9px;top:46px;font-family:var(--play);font-weight:600;font-size:16px;white-space:nowrap}
+
+/* ---------- BP 153 ---------- */
+.bp{height:1299px;background:#000;color:#fff}
+.bp-kicker{left:68px;top:247.82px;font-family:var(--aggro);font-weight:500;font-size:28.377px;line-height:1.4;letter-spacing:-.57px;white-space:nowrap}
+.bp-txt{left:60px;top:303px;width:721px;display:flex;flex-direction:column;gap:30px}
+.bp-txt .t{width:500px;font-weight:600;font-size:40px;line-height:1.4;letter-spacing:-.8px}
+.bp-txt .d{width:500px;margin-top:-10px;white-space:nowrap;font-weight:500;font-size:28px;line-height:1.4;letter-spacing:-.56px}
+.bp-since{left:1430px;top:910.28px;font-family:var(--play);font-style:italic;font-weight:500;font-size:100px;line-height:normal;letter-spacing:-2px;white-space:nowrap}
+.bp-end{right:74px;top:1073.28px;font-weight:500;font-size:28px;line-height:1.4;letter-spacing:-.56px;text-align:right;white-space:nowrap}
+
+/* ---------- New Arrivals ---------- */
+.new{height:1166px;background:#fff}
+.new-head{left:45.5px;top:150.27px;width:1800px;display:flex;flex-direction:column;gap:10px}
+.new-head .kicker{font-family:var(--aggro);font-weight:500;font-size:28px;letter-spacing:-1.12px;line-height:normal}
+.new-head .row{display:flex;justify-content:space-between;align-items:flex-end}
+.new-row{left:0;top:662.27px;width:1920px;height:380px}
+.new-row img{position:absolute;top:0;height:380px;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.new-row img:hover{transform:translateY(-10px)}
+
+/* ---------- Best Product ---------- */
+.best{height:1225px;background:#fff}
+.best-side{left:60px;top:433.27px;height:609px;display:flex;flex-direction:column;justify-content:space-between}
+.best-side .lead{font-weight:400;letter-spacing:-.72px}
+.tabs{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.tabs button{border:1px solid #000;border-radius:999px;padding:10px 20px;font-family:var(--aggro);font-weight:300;font-size:20px;line-height:1.4;letter-spacing:-.4px;white-space:nowrap;transition:background .25s,color .25s}
+.tabs button.on,.tabs button:hover{background:#000;color:#fff}
+.best-row{left:759px;top:433.27px;width:1161px;height:582px}
+.best-row img{position:absolute;top:0;height:582px;object-fit:cover;object-position:0 0;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.best-row img:hover{transform:translateY(-12px) rotate(-2deg)}
+.best-bar{left:759px;top:1039.27px;width:1345px;height:3px;background:rgba(0,0,0,.1)}
+.best-bar i{display:block;width:360px;height:3px;background:#000;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+
+/* ---------- News ---------- */
+.news{height:1196px;background:#fff}
+.news-head{left:60px;top:95.27px;width:1801px;display:flex;align-items:center;justify-content:space-between}
+.news-head .big{line-height:1.4}
+.news-head i{width:242.667px;height:1px;background:#000}
+.news-body{left:60px;top:388.27px;width:1801px;display:flex;align-items:center;justify-content:space-between}
+.news-body>img{width:656px;height:665px;object-fit:cover}
+.news-r{width:1044px;height:633px;display:flex;flex-direction:column;justify-content:space-between}
+.news-r article{display:flex;flex-direction:column;gap:18px}
+.news-r h3{font-weight:600;font-size:28px;line-height:1.4;letter-spacing:-.56px;white-space:nowrap}
+.news-r .body{font-size:22px;line-height:1.4;letter-spacing:-.44px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.news-r .meta{display:flex;justify-content:space-between;align-items:center;font-size:20px;line-height:1.4;letter-spacing:-.4px}
+.news-r .meta time{color:#6b6b6b}
+.news-r .meta a{display:flex;align-items:center;font-weight:500}
+.news-r .meta svg{fill:currentColor;transition:transform .3s}
+.news-r .meta a:hover svg{transform:translateX(4px)}
+.list{display:flex;flex-direction:column;gap:23px}
+.list-h{display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--aggro);font-weight:300;line-height:1.4}
+.list-h span{font-size:24px}.list-h a{font-size:20px}
+.list ul{display:flex;flex-direction:column;gap:16px;font-size:22px;line-height:1.4;letter-spacing:-.44px;white-space:nowrap}
+.list li{display:flex;justify-content:space-between;border-bottom:1px solid #000;padding-bottom:16px}
+.list li:first-child{border-top:1px solid #000;padding-top:16px}
+.list li a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- Footer ---------- */
+.ft{height:773px;background:#000;color:#fff}
+.ft-slogan{left:52px;top:58px;width:412px;font-weight:700;font-size:36px;line-height:1.4;letter-spacing:-.72px}
+.ft-links{left:52px;top:185.27px;display:flex;align-items:center;gap:12px;font-size:18px;line-height:1.4;color:#dfdfdf;white-space:nowrap}
+.ft-links li+li::before{content:"";display:inline-block;width:1px;height:9px;background:#dfdfdf;margin-right:12px;vertical-align:middle}
+.ft-links a:hover{color:#fff}
+.ft-info{left:1273px;top:69.27px;height:137px;display:flex;gap:103px;align-items:flex-end}
+.ft-info address{height:100%;padding:16px 0;display:flex;flex-direction:column;justify-content:space-between;font-style:normal;font-weight:600;font-size:16px;line-height:1.4;letter-spacing:-.32px;white-space:nowrap}
+.ft-r{width:205px;height:100%;padding:16px 0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.family{width:100%;display:flex;justify-content:space-between;align-items:center;border:1px solid #fff;border-radius:10px;padding:10px;font-weight:600;font-size:16px;line-height:1.4;letter-spacing:-.32px}
+.family svg{fill:#fff}
+.sns{display:flex;gap:12px}
+.sns svg{display:block;transition:transform .25s}
+.sns a:hover svg{transform:translateY(-3px)}
+.ft-copy{left:70px;top:712.27px;width:362px;font-size:14.058px;line-height:1.4;letter-spacing:-.28px;color:#565656}
+
+/* Make Your Mark: 스크롤을 내리면 사진 카드가 하나씩 차례로 등장 (위치 순서: Expertise → Emotion → Energetic) */
+.js .card.rv{opacity:0;transform:translateY(80px);clip-path:inset(18% 0 0 0)}
+.card.rv.in{opacity:1;transform:none;clip-path:inset(0);transition:opacity .9s ease-out,transform 1.2s cubic-bezier(.22,1,.36,1),clip-path 1.2s cubic-bezier(.65,0,.35,1)}
+.js .card.rv .cap{opacity:0;transform:translateY(20px)}
+.card.rv.in .cap{opacity:1;transform:none;transition:opacity .7s ease-out .55s,transform .9s cubic-bezier(.22,1,.36,1) .55s}
+@media (prefers-reduced-motion:reduce){.js .card.rv,.js .card.rv .cap{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
