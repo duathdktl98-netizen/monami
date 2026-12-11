@@ -88,10 +88,10 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .new-head .kicker{font-family:var(--aggro);font-weight:500;font-size:28px;letter-spacing:-1.12px;line-height:normal}
 .new-head .row{display:flex;justify-content:space-between;align-items:flex-end}
 .new-row{left:0;top:662.27px;width:1920px;height:400px;padding-top:20px;margin-top:-20px;overflow:hidden}
-/* 이미지 5장(1840px) + 간격 5개(100px) = 1940px 만큼 이동하면 복제본과 정확히 이어짐 */
-.new-track{display:flex;gap:20px;width:max-content;animation:dm-slide 40s linear infinite}
+/* 이미지 5장(2157px) + 간격 5개(100px) = 2257px 만큼 이동하면 복제본과 정확히 이어짐 */
+.new-track{display:flex;gap:20px;width:max-content;animation:dm-slide 46s linear infinite}
 .new-row:hover .new-track{animation-play-state:paused}
-@keyframes dm-slide{to{transform:translateX(-1940px)}}
+@keyframes dm-slide{to{transform:translateX(-2257px)}}
 @media (prefers-reduced-motion:reduce){.new-track{animation:none}}
 .new-row img{flex:none;height:380px;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .new-row img:hover{transform:translateY(-10px)}
