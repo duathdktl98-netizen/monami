@@ -31,11 +31,13 @@
     cards.forEach(c => io.observe(c));
   }
 
-  // Best Product 탭: 선택 표시 + 아래 진행 막대 이동 (실제 제품 바꾸기는 아직 없음)
+  // Best Product 탭: 선택 표시만 바뀌고, 아래 슬라이드 막대는 움직이지 않고 고정 (실제 제품 바꾸기는 아직 없음)
   const tabs = [...document.querySelectorAll("#tabs button")];
-  const bar = document.querySelector(".best-bar i");
-  tabs.forEach((b, i) => b.addEventListener("click", () => {
+  tabs.forEach(b => b.addEventListener("click", () => {
     tabs.forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b); });
-    bar.style.transform = `translateX(${i * (1345 - 360) / 3}px)`;
   }));
+
+  // Desk Mates: 이미지 묶음을 한 번 더 붙여서 자동 슬라이드가 끊김 없이 이어지게 함
+  const track = document.getElementById("newTrack");
+  [...track.children].forEach(img => { const c = img.cloneNode(); c.setAttribute("aria-hidden", "true"); track.append(c); });
 })();

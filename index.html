@@ -64,11 +64,6 @@
     <img class="cover" src="assets/energetic.jpg" alt="타자기 자판">
     <figcaption class="abs cap r" style="left:17px;top:416px"><b>Energetic</b>익숙한 도구에 새로운 시도를 더해<br>쓰고 그리는 방법을 넓혀 갑니다</figcaption>
   </figure>
-  <div class="abs quick">
-    <a href="#" class="q1"><span>MONAMI</span><i>Brand Mall</i></a>
-    <a href="#">대량 구매<br>문의</a>
-    <a href="#">고객 문의</a>
-  </div>
 </section>
 
 <!-- BP 153 -->
@@ -95,12 +90,15 @@
       <a class="pill-btn sm" href="#">VIEW MORE <svg viewBox="0 0 24 24" width="22.5" height="22.5" aria-hidden="true"><path d="M16.01 11H4v2h12.01v3L20 12l-3.99-4z"/></svg></a>
     </div>
   </div>
+  <!-- 이미지들이 오른쪽에서 왼쪽으로 끊김 없이 자동으로 흘러감 (마우스를 올리면 멈춤) -->
   <div class="abs new-row">
-    <img src="assets/dm1.jpg" alt="" style="left:0;width:214px">
-    <img src="assets/dm2.webp" alt="" style="left:234px;width:380px">
-    <img src="assets/dm3.jpg" alt="" style="left:634px;width:586px">
-    <img src="assets/dm4.webp" alt="" style="left:1240px;width:369px">
-    <img src="assets/dm5.webp" alt="" style="left:1629px;width:291px">
+    <div class="new-track" id="newTrack">
+      <img src="assets/dm1.jpg" alt="" style="width:214px">
+      <img src="assets/dm2.webp" alt="" style="width:380px">
+      <img src="assets/dm3.jpg" alt="" style="width:586px">
+      <img src="assets/dm4.webp" alt="" style="width:369px">
+      <img src="assets/dm5.webp" alt="" style="width:291px">
+    </div>
   </div>
 </section>
 
@@ -145,6 +143,13 @@
     </div>
   </div>
 </section>
+
+<!-- 플로팅 메뉴: 화면 오른쪽 아래에 고정되어 스크롤을 내려도 따라다님 -->
+<div class="quick" id="quick">
+  <a href="#" class="q1"><span>MONAMI</span><i>Brand Mall</i></a>
+  <a href="#">대량 구매<br>문의</a>
+  <a href="#">고객 문의</a>
+</div>
 
 <!-- FOOTER -->
 <footer class="ft">

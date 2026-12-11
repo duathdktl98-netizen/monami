@@ -65,8 +65,9 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .cap{display:flex;flex-direction:column;gap:16px;width:560px;color:#fff;font-weight:500;font-size:30px;line-height:1.3;letter-spacing:-.6px}
 .cap.r{text-align:right}
 .cap b{font-family:var(--play);font-style:italic;font-weight:500;font-size:48px;line-height:1.4;letter-spacing:0}
-.quick{left:1734px;top:2276.27px;display:flex;flex-direction:column;gap:10px;width:100px}
-.quick a{position:relative;display:flex;align-items:center;justify-content:center;width:100px;height:100px;border-radius:50%;background:#000;color:#fff;font-weight:600;font-size:16px;line-height:1.4;text-align:center;transition:transform .3s}
+/* 플로팅 메뉴: 화면에 고정 (가로 위치는 기존과 동일하게 오른쪽에서 86px) */
+.quick{position:fixed;right:86px;bottom:60px;z-index:40;display:flex;flex-direction:column;gap:10px;width:100px}
+.quick a{position:relative;display:flex;align-items:center;justify-content:center;width:100px;height:100px;border-radius:50%;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:16px;line-height:1.4;text-align:center;transition:transform .3s}
 .quick a:hover{transform:scale(1.06)}
 .quick .q1{flex-direction:column;align-items:flex-start;justify-content:flex-start}
 .quick .q1 span{position:absolute;left:20px;top:29px;font-size:14px}
@@ -86,8 +87,13 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .new-head{left:45.5px;top:150.27px;width:1800px;display:flex;flex-direction:column;gap:10px}
 .new-head .kicker{font-family:var(--aggro);font-weight:500;font-size:28px;letter-spacing:-1.12px;line-height:normal}
 .new-head .row{display:flex;justify-content:space-between;align-items:flex-end}
-.new-row{left:0;top:662.27px;width:1920px;height:380px}
-.new-row img{position:absolute;top:0;height:380px;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.new-row{left:0;top:662.27px;width:1920px;height:400px;padding-top:20px;margin-top:-20px;overflow:hidden}
+/* 이미지 5장(1840px) + 간격 5개(100px) = 1940px 만큼 이동하면 복제본과 정확히 이어짐 */
+.new-track{display:flex;gap:20px;width:max-content;animation:dm-slide 40s linear infinite}
+.new-row:hover .new-track{animation-play-state:paused}
+@keyframes dm-slide{to{transform:translateX(-1940px)}}
+@media (prefers-reduced-motion:reduce){.new-track{animation:none}}
+.new-row img{flex:none;height:380px;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .new-row img:hover{transform:translateY(-10px)}
 
 /* ---------- Best Product ---------- */
@@ -101,7 +107,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .best-row img{position:absolute;top:0;height:582px;object-fit:cover;object-position:0 0;transition:transform .6s cubic-bezier(.22,1,.36,1)}
 .best-row img:hover{transform:translateY(-12px) rotate(-2deg)}
 .best-bar{left:759px;top:1039.27px;width:1345px;height:3px;background:rgba(0,0,0,.1)}
-.best-bar i{display:block;width:360px;height:3px;background:#000;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.best-bar i{display:block;width:360px;height:3px;background:#000}
 
 /* ---------- News ---------- */
 .news{height:1196px;background:#fff}
